@@ -1,2 +1,2 @@
-# responsive-web-design
-Some of my projects completed as part of the Responsive Web Design course on freeCodeCamp
+# How to view
+You can use this site to view the pages: [htmlpreview.github.io](htmlpreview.github.io)
